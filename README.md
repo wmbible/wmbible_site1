@@ -1,1 +1,0 @@
-# wmbible_site1

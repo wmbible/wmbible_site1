@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>West MI Baptist Bible Church</title>
+    <link href="https://wmbible.github.io/wmbible_site1/feed.xml" rel="self" />
+    <link href="https://wmbible.github.io/wmbible_site1" />
+    <updated>1969-12-31T19:00:00-05:00</updated>
+    <author>
+        <name>Christian</name>
+    </author>
+    <id>https://wmbible.github.io/wmbible_site1</id>
+
+</feed>
