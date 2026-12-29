@@ -6,4 +6,3 @@ User-agent: CCBot
 Disallow: /
 User-agent: *
 Disallow:
-Sitemap: https://wmbible.github.io/wmbible_site1/sitemap.xml
