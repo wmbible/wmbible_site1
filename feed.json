@@ -2,8 +2,8 @@
     "version": "https://jsonfeed.org/version/1",
     "title": "West MI Baptist Bible Church",
     "description": "",
-    "home_page_url": "https://wmbible.github.io/wmbible_site1",
-    "feed_url": "https://wmbible.github.io/wmbible_site1/feed.json",
+    "home_page_url": "https://wmbible.com",
+    "feed_url": "https://wmbible.com/feed.json",
     "user_comment": "",
     "author": {
         "name": "Christian"
